@@ -1,5 +1,10 @@
 It's a course simulator that helps you get information about courses easily.
 
+## Questions
+1. Where is the server?
+2. How could I know course information?
+3. When can we get credit?
+
 ## non-Functional Requirement
 1. Backend: Ruby on Rails
 2. Frontend: React
