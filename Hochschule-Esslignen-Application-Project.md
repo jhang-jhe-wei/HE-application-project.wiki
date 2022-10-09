@@ -1,4 +1,15 @@
 It's a course simulator that helps you get information about courses easily.
+
+## non-Funtional Requirement
+1. Backend: Ruby on Rails
+2. Frontend: React
+3. DevOps: Docker, GitHub Action
+4. Database: MySQL
+5. Production environment: Linode ubuntu20.04
+6. Language: English
+7. Timezone: Germany
+
+## Functional Requirement
 1. Course simulator
 ## UI
 <img width="500" alt="貼上的影像_2022_10_9_上午11_23" src="https://user-images.githubusercontent.com/59594475/194748941-bf612ae8-39ae-42be-b29a-4a20826d3e9b.png">
