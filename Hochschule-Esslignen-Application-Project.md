@@ -4,6 +4,7 @@ It's a course simulator that helps you get information about courses easily.
 1. Where is the server?
 2. How could I know course information?
 3. When can we get credit?
+4. When is the due date for finishing the project?
 
 ## non-Functional Requirement
 1. Backend: Ruby on Rails
