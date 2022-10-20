@@ -11,7 +11,7 @@
 * How can we set up the HS Oauth2? (e.g. callback URL)
 * Does it limit on HS Oauth2 callback URL(e.g. the same domain)?
 * What information can we get from HS Oauth2?(e.g. student's name, passed courses, grade)
-* Where can we get information about HS Oauth2 if we need more detail? get help from who?
+* Who can we get information about HS Oauth2 if we need more detail?
 ## Others
 * How can we get course information? does it have some API?
 * How can we know the precondition of the course? (e.g. must pass OOS1 before taking OOS2)
