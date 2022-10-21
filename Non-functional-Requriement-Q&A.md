@@ -2,6 +2,7 @@
 * Why using PHP as a backend language is necessary? because the server only can interpret PHP?
 * How to run our code in the HS server if we use PHP?
 * Can we store data on the HS server? Does it have a database system?
+SQLite
 * How can we access the HS server? if we use ssh how can we set up our key?
 
 ## Oauth2
