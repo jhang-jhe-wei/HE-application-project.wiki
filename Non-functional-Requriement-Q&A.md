@@ -17,4 +17,4 @@ SQLite
 * How can we get course information? does it have some API?
 * How can we know the precondition of the course? (e.g. must pass OOS1 before taking OOS2)
 * When can we find the prof or make an appointment with him?
-* If we have already done the Oauth2 login, is it enough for our project?
+* If we have already done the Oauth2 login, is it enough for our project or we need to do something?
