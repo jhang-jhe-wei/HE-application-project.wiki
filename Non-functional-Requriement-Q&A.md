@@ -13,7 +13,7 @@ SQLite
 * Does it limit on HS Oauth2 callback URL(e.g. the same domain)?
 * What information can we get from HS Oauth2?(e.g. student's name, passed courses, grade)
 * Who can we get information about HS Oauth2 if we need more detail?
-## Others
+## Others php를 사용해서 oauth2 연결해서 뭐볼수있는지 설명하면 
 * How can we get course information? does it have some API?
 * How can we know the precondition of the course? (e.g. must pass OOS1 before taking OOS2)
 * When can we find the prof or make an appointment with him?
