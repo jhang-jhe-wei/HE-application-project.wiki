@@ -5,7 +5,7 @@
 SQLite
 * How can we access the HS server? if we use ssh how can we set up our key?
 
-## Oauth2: We have to github project in HE gitlab(Leon's video chat program)
+## Oauth2: We have to find github project in HE gitlab(Leon's video chat program)
 * What difference between HS Oauth2 and the others? (e.g. Google Oauth)
 
 ![image](https://user-images.githubusercontent.com/59594475/197076388-b016a8c6-7f05-4eed-93e4-94e6109b4a38.png)
